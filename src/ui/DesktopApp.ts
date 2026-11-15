@@ -2366,6 +2366,25 @@ export class DesktopApp {
 
     this.uiContainer.innerHTML = `
       <style>
+        .title-support {
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          min-height: 38px;
+          padding: 0 12px;
+          border: 1px solid #62c4ed59;
+          border-radius: 999px;
+          color: #b9e9ff;
+          background: #0d1a2ceb;
+          font-size: 12px;
+          text-decoration: none;
+          margin-top: 12px;
+          flex-shrink: 0;
+          pointer-events: auto;
+          font-family: ui-monospace, monospace;
+        }
+        .title-support:hover { background: #172f46; }
+        .title-support:focus-visible { outline: 2px solid #b9e9ff; outline-offset: 3px; }
         @media (max-height: 520px) {
           #title-screen-container h1 {
             font-size: clamp(20px, 4.8vw, 36px) !important;
@@ -2487,10 +2506,11 @@ export class DesktopApp {
             transition: all 0.2s ease;
             min-width: 220px;
           ">SETTINGS / LOCAL AI</button>
+          <a class="title-support" href="https://buymeacoffee.com/jayanand" target="_blank" rel="noopener noreferrer">Buy me a coffee <span aria-hidden="true">↗</span></a>
         </div>
 
         <div id="audio-unlock-hint" style="
-          margin-top: 28px;
+          margin-top: 12px;
           font-family: ui-monospace, monospace;
           font-size: 11px;
           letter-spacing: 0.2em;
