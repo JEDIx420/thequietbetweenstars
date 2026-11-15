@@ -2369,23 +2369,30 @@ export class DesktopApp {
         .title-support {
           display: inline-flex;
           align-items: center;
-          gap: 7px;
-          min-height: 38px;
-          padding: 0 12px;
-          border: 1px solid #62c4ed59;
+          justify-content: center;
+          gap: 12px;
+          min-width: 232px;
+          min-height: 50px;
+          box-sizing: border-box;
+          padding: 0 20px;
+          border: 1px solid #73ccf38c;
           border-radius: 999px;
-          color: #b9e9ff;
-          background: #0d1a2ceb;
-          font-size: 12px;
+          color: #def5ff;
+          background: linear-gradient(135deg, #17364b, #0c1b2c);
+          box-shadow: inset 0 1px 0 #b9e9ff20;
+          font-size: 15px;
+          font-weight: 650;
           text-decoration: none;
-          margin-top: 12px;
+          margin-top: 4px;
           flex-shrink: 0;
           pointer-events: auto;
-          font-family: ui-monospace, monospace;
         }
-        .title-support:hover { background: #172f46; }
+        .title-support-mark { color: #9bddfc; font-size: 19px; line-height: 1; }
+        .title-support-arrow { color: #9bddfc; font-size: 13px; }
+        .title-support:hover { background: #20425a; border-color: #9bddfc; }
         .title-support:focus-visible { outline: 2px solid #b9e9ff; outline-offset: 3px; }
         @media (max-height: 520px) {
+          .title-support { min-height: 44px; min-width: 220px; margin-top: 0; }
           #title-screen-container h1 {
             font-size: clamp(20px, 4.8vw, 36px) !important;
             margin: 0 0 6px 0 !important;
@@ -2506,7 +2513,11 @@ export class DesktopApp {
             transition: all 0.2s ease;
             min-width: 220px;
           ">SETTINGS / LOCAL AI</button>
-          <a class="title-support" href="https://buymeacoffee.com/jayanand" target="_blank" rel="noopener noreferrer">Buy me a coffee <span aria-hidden="true">↗</span></a>
+          <a class="title-support" href="https://buymeacoffee.com/jayanand" target="_blank" rel="noopener noreferrer">
+            <span class="title-support-mark" aria-hidden="true">☕︎</span>
+            Buy me a coffee
+            <span class="title-support-arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
 
         <div id="audio-unlock-hint" style="
