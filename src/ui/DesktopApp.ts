@@ -2513,9 +2513,9 @@ export class DesktopApp {
             transition: all 0.2s ease;
             min-width: 220px;
           ">SETTINGS / LOCAL AI</button>
-          <a class="title-support" href="https://buymeacoffee.com/jayanand" target="_blank" rel="noopener noreferrer">
+          <a class="title-support" href="https://buymeachai.in/jayanand.jayakumar" target="_blank" rel="noopener noreferrer">
             <span class="title-support-mark" aria-hidden="true">☕︎</span>
-            Buy me a coffee
+            Buy Me a chai
             <span class="title-support-arrow" aria-hidden="true">↗</span>
           </a>
         </div>
